@@ -229,3 +229,6 @@ core.*
 
 # Hydra working-directory output from G3A engineering smoke tests
 /outputs/
+
+# macOS
+.DS_Store
